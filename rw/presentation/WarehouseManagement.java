@@ -26,7 +26,10 @@ public class WarehouseManagement {
                     warehouseBusiness.displayProducts();
                     break;
                 case 2:
-                    warehouseBusiness.addProduct(sc);
+                    do {
+                        warehouseBusiness.addProduct(sc);
+                        System.out.print("Ban co muon tiep tuc them khong? (Y/N): ");
+                    } while (sc.nextLine().trim().equalsIgnoreCase("Y"));
                     break;
                 case 3:
                     warehouseBusiness.updateProduct(sc);
